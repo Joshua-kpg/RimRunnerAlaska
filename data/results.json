@@ -423,6 +423,21 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "e6c46d92-0a69-45e9-a00a-185ea65d9d8f": {
+   "awayMp": "d2520dc3-01e9-461f-b26f-86aa19ea31c2",
+   "awayScore": 81,
+   "date": "2026-12-17",
+   "forfeit": false,
+   "gameId": "ak26-x013",
+   "gameType": "tournament",
+   "homeMp": "21fba82f-af2a-4ad0-b884-063561c180b1",
+   "homeScore": 38,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "f95182c5-7252-4909-8714-f62528cb9910": {
    "awayMp": "b7de983b-99b0-4abb-90ed-da327d8a9596",
    "awayScore": 68,
