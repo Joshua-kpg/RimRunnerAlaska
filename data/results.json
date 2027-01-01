@@ -665,6 +665,21 @@
    "state": "applied",
    "winner": "home"
   },
+  "709d1445-2b82-44de-a254-df5d089c272f": {
+   "awayMp": "178a9e1d-a2a4-42f8-970a-1e88eadf51ae",
+   "awayScore": 21,
+   "date": "2027-01-01",
+   "forfeit": false,
+   "gameId": "ak26-x006",
+   "gameType": "tournament",
+   "homeMp": "140ccad7-813c-45a2-83c7-dcd227af526a",
+   "homeScore": 49,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "7390e698-f9b2-4788-9c75-7ce8ac5e56ac": {
    "awayMp": "e95903c4-ff26-4953-baee-bf5ea0775af1",
    "awayScore": 104,
